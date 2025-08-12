@@ -10,11 +10,18 @@
 
 
 In-Memory Cache;
--Datalar RAM'de yani memory'de tutulur. Uygulamayı bir sunucuda ayağa kaldırıyorsak memory Cache sorun değildir. Fakat uygulamanın farklı sunuculardaki instance'ları alındığında cache kayıtları farklı olabilir. Bunu önlemek için distributed cache kullanılır. Bir sunucuda uygulamayı ayağa kaldırıyorsak in-memory cache güzel bir yöntemdir.
+-Datalar RAM'de yani memory'de tutulur. Uygulamayı bir sunucuda ayağa kaldırıyorsak memory Cache sorun değildir. 
+Fakat uygulamanın farklı sunuculardaki instance'ları alındığında cache kayıtları farklı olabilir. Bunu önlemek için 
+distributed cache kullanılır. Bir sunucuda uygulamayı ayağa kaldırıyorsak in-memory cache güzel bir yöntemdir.
 
 Distributed Cache;
--Uygulamanın ayağa kalktığı host'taki RAM'de değil ayrı bir alanda verilerin tutulması ile oluşur.  In-Memory cache'de uygulama restart olduğunda cache'ler silinir fakat distributed'da farklı bir serviste saklandığı için cacheler silinmez. Böylece RAM'de tutulmadığı için veri tutarsızlığının önüne geçilmiş olur. Redis distributed cache servislerinden birisidir. 
-- İki dezavantajı vardır, bunlardan biri hızdır. In-Memory Cache'deki dataya cok daha hızlı erişilebilirken servise istek atıldığı için distributed cache'de daha yavaş erişilir. Fakat bu hız farkı gözle görülebilir seviyede değildir. Diğer dezavantaj ise in-memory cache'i projeye implemente etmek çok daha kolaydır. Veri tutarlılığı hızdan daha önemlidir bu sebeple distributed cache birçok problemlemi çözer.
+-Uygulamanın ayağa kalktığı host'taki RAM'de değil ayrı bir alanda verilerin tutulması ile oluşur.  In-Memory cache'de 
+uygulama restart olduğunda cache'ler silinir fakat distributed'da farklı bir serviste saklandığı için cacheler silinmez. 
+Böylece RAM'de tutulmadığı için veri tutarsızlığının önüne geçilmiş olur. Redis distributed cache servislerinden birisidir. 
+-İki dezavantajı vardır, bunlardan biri hızdır. In-Memory Cache'deki dataya cok daha hızlı erişilebilirken servise istek 
+atıldığı için distributed cache'de daha yavaş erişilir. Fakat bu hız farkı gözle görülebilir seviyede değildir. Diğer dezavantaj 
+ise in-memory cache'i projeye implemente etmek çok daha kolaydır. Veri tutarlılığı hızdan daha önemlidir bu sebeple distributed 
+cache birçok problemlemi çözer.
 
 
 
